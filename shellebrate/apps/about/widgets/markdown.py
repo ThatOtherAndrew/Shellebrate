@@ -48,6 +48,8 @@ if Python isn't your cup of tea, there are also alternatives such as
 [Bubble Tea](https://github.com/charmbracelet/bubbletea) (Go), [Ink](https://github.com/vadimdemedes/ink) (ReactJS) and
 [Ratatui](https://ratatui.rs/) (Rust).
 
+If you want some help getting started, then check out the **⚡ Quickstart app** on the desktop!
+
 ---
 
 — ⚝
