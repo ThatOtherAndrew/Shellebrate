@@ -1,6 +1,6 @@
 from pathlib import PurePath
 
-from textual.widgets import MarkdownViewer, Markdown
+from textual.widgets import MarkdownViewer
 
 from shellebrate import Terminal93
 
