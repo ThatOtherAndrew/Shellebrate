@@ -31,7 +31,7 @@ You could:
 - **Make something pretty**, like [Asciiquarium](https://github.com/cmatsuoka/asciiquarium) or
   [cbonsai](https://gitlab.com/jallbrit/cbonsai)!
 - **Build a game**, like [SSHTron](https://github.com/zachlatta/sshtron)!
-- **Create a client**, like [WeeChat](http://weechat.org/) or [Discordo](https://github.com/ayn2op/discordo)!
+- **Create a client**, like [WeeChat](https://weechat.org/) or [Discordo](https://github.com/ayn2op/discordo)!
 - **Your own thing** - surprise me! :O
 
 ## Any prizes?
