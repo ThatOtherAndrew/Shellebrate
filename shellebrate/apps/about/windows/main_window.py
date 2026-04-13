@@ -6,7 +6,7 @@ from ..widgets.markdown import WelcomeMarkdown
 
 class MainWindow(Window):
     TITLE = 'Welcome to Shellebrate!'
-    WIDTH = 60
+    WIDTH = 80
     HEIGHT = 25
 
     def content(self) -> ComposeResult:
